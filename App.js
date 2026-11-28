@@ -12,7 +12,7 @@ export default function App() {
   const handlePress = () => {
     Alert.alert(
       'Mobile Warehouse',
-      'Project berhasil dijalankan!'
+      'Project berhasil dijalankan dan siap digunakan!'
     );
   };
 
@@ -21,11 +21,12 @@ export default function App() {
       <Text style={styles.icon}> </Text>
 
       <Text style={styles.title}>
-        Mobile Warehouse
+        Mutiara Ramadhani
+        202413012
       </Text>
 
       <Text style={styles.subtitle}>
-        Management System
+        MobileWarehouse - Sistem Informasi 
       </Text>
 
       <Text style={styles.description}>
@@ -38,7 +39,7 @@ export default function App() {
         onPress={handlePress}
       >
         <Text style={styles.buttonText}>
-          Mulai Aplikasi
+            Klik untuk Mulai Aplikasi
         </Text>
       </Pressable>
 
